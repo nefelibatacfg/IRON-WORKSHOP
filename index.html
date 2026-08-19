@@ -13,8 +13,8 @@
     margin: 0;
     padding: 16px;
   }
-  a { color: #FF00FF; text-decoration: underline; }
-  a:hover { background: #FF00FF; color: #000; }
+  a { color: #00FF00; text-decoration: underline; }
+  a:hover { background: #00FF00; color: #000; }
   table { border-color: #fff; }
   .center { text-align: center; }
   .big { font-size: 40px; font-weight: bold; letter-spacing: 2px; }
@@ -31,8 +31,7 @@
 <table border="0" cellpadding="0" cellspacing="0" width="80%" style="position: relative;">
   <tr>
     <td align="center">
-      <div class="big">&gt;&gt; IRON WORKSHOP &lt;&lt;</div>
-      <div class="small">hi, welcome to my little corner of the world wide web.</div>
+      <div class="big"><span style="color:#00FF00">&gt;&gt;</span> IRON WORKSHOP <span style="color:#00FF00">&lt;&lt;</span></div>
       <img src="YTprofile.png" alt="iron workshop logo" width="60" height="60" border="1" style="position: absolute; top: 0; right: 0;">
     </td>
   </tr>
@@ -47,11 +46,12 @@
 <center>
 <table border="3" cellpadding="8" cellspacing="0" width="80%" class="nav">
   <tr bgcolor="#FFFFFF">
-    <td align="center" width="20%"><a href="#music"><font color="#000000">[ MUSIC ]</font></a></td>
-    <td align="center" width="20%"><a href="#art"><font color="#000000">[ DIGITAL ART ]</font></a></td>
-    <td align="center" width="20%"><a href="#decomps"><font color="#000000">[ ROM DECOMPS ]</font></a></td>
-    <td align="center" width="20%"><a href="#misc"><font color="#000000">[ MISC PROJECTS ]</font></a></td>
-    <td align="center" width="20%"><a href="#hobbies"><font color="#000000">[ HOBBIES ]</font></a></td>
+    <td align="center" width="15%"><a href="#music"><font color="#000000" data-i18n="nav.music">[ MUSIC ]</font></a></td>
+    <td align="center" width="15%"><a href="#art"><font color="#000000" data-i18n="nav.art">[ DIGITAL ART ]</font></a></td>
+    <td align="center" width="15%"><a href="#decomps"><font color="#000000" data-i18n="nav.decomps">[ ROM DECOMPS ]</font></a></td>
+    <td align="center" width="15%"><a href="#misc"><font color="#000000" data-i18n="nav.misc">[ MISC PROJECTS ]</font></a></td>
+    <td align="center" width="15%"><a href="#hobbies"><font color="#000000" data-i18n="nav.hobbies">[ HOBBIES ]</font></a></td>
+    <td align="center" width="25%"><a href="#" onclick="return toggleLang();"><font color="#000000" id="lang-toggle">[ ESPAÑOL ]</font></a></td>
   </tr>
 </table>
 </center>
@@ -62,15 +62,13 @@
 
 <!-- WHO IS IRON? -->
 <center>
-<div class="section-title">== WHO IS IRON? ==</div>
-<div class="section-sub">a little about the guy behind the workshop.</div>
+<div class="section-title" data-i18n="who.title">== WHO IS IRON? ==</div>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="70%">
   <tr><td align="left">
-    <font size="3">I'm an electronic music producer, media nerd, gamer, and digital art hobbyist from Uruguay. I love tinkering with 3D and 2D design, video editing, and creative tools, both old and new. I'm always on the lookout for free, niche tools to use in my videos and music.<br><br>
-    I also have a background in audiovisual production, which I formally studied. I've written scripts for independent productions and worked as an assistant director on a music video for a local heavy metal band.</font>
+    <font size="3"><span data-i18n="who.p1">I'm an electronic music producer, media nerd, gamer, and digital art hobbyist from Uruguay. I love tinkering with 3D and 2D design, video editing, and creative tools, both old and new. I'm always on the lookout for free, niche tools to use in my videos and music.</span><br><br><span data-i18n="who.p2">I also have a background in audiovisual production, which I formally studied. I've written scripts for independent productions and worked as an assistant director on a music video for a local heavy metal band.</span></font>
   </td></tr>
-  <tr><td align="center"><font size="3"><a href="https://linktr.ee/ir0n">&gt; link tree with all my personal links &lt;</a></font></td></tr>
+  <tr><td align="center"><font size="3"><a href="https://linktr.ee/ir0n" data-i18n="who.linktree">&gt; link tree with all my personal links &lt;</a></font></td></tr>
 </table>
 </center>
 
@@ -81,18 +79,17 @@
 <!-- MUSIC -->
 <a name="music"></a>
 <center>
-<div class="section-title">== MUSIC ==</div>
+<div class="section-title" data-i18n="music.title">== MUSIC ==</div>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="70%">
   <tr><td align="left">
-    <font size="3">I started producing music around 2020. Synthwave was my main genre for a while, partly because of the accessibility of synths and presets. Nowadays, I like to think I've developed my own style—or at least something that feels like my own.<br><br>
-    I enjoy experimenting a lot, so I've produced tracks ranging from synthwave, synthpop, and darkwave to dubstep, DnB, lo-fi, and beyond.</font>
+    <font size="3"><span data-i18n="music.p1">I started producing music around 2020. Synthwave was my main genre for a while, partly because of the accessibility of synths and presets. Nowadays, I like to think I've developed my own style—or at least something that feels like my own.</span><br><br><span data-i18n="music.p2">I enjoy experimenting a lot, so I've produced tracks ranging from synthwave, synthpop, and darkwave to dubstep, DnB, lo-fi, and beyond.</span></font>
   </td></tr>
 </table>
 <br>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
   <tr><td align="center"><a href="https://soundcloud.com/skeltal-iron">&gt; SOUNDCLOUD &lt;</a></td></tr>
-  <tr><td align="center"><a href="https://www.youtube.com/@ir0n2099">&gt; YOUTUBE CHANNEL &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://www.youtube.com/@ir0n2099" data-i18n="link.youtube">&gt; YOUTUBE CHANNEL &lt;</a></td></tr>
   <tr><td align="center"><a href="https://open.spotify.com/artist/2kSqf1IQ8LDgreMrXIXHnb?si=qqIn5ZaJRsa8uU7CRuzw3w">&gt; SPOTIFY &lt;</a></td></tr>
   <tr><td align="center"><a href="https://ir0n.bandcamp.com/">&gt; BANDCAMP &lt;</a></td></tr>
   <tr><td align="center"><a href="https://music.apple.com/us/artist/ir0n/">&gt; APPLE MUSIC &lt;</a></td></tr>
@@ -106,11 +103,11 @@
 <!-- DIGITAL ART -->
 <a name="art"></a>
 <center>
-<div class="section-title">== DIGITAL ART ==</div>
+<div class="section-title" data-i18n="art.title">== DIGITAL ART ==</div>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="70%">
   <tr><td align="left">
-    I'm not a professional at all; I just enjoy playing with 2D and 3D design tools. I know a little bit of Blender, and I know my way around Photoshop. I've been using it for more than 15 years. Most of the things I design are for my music videos and to maintain a personal theme across the platforms I use.</font>
+    <span data-i18n="art.p1">I'm not a professional at all; I just enjoy playing with 2D and 3D design tools. I know a little bit of Blender, and I know my way around Photoshop. I've been using it for more than 15 years. Most of the things I design are for my music videos and to maintain a personal theme across the platforms I use.</span>
   </td></tr>
 </table>
 <br>
@@ -122,7 +119,7 @@
 </table>
 <br>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
-  <tr><td align="center"><a href="https://www.deviantart.com/ir0nstuff">&gt; DEVIANTART PROFILE &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://www.deviantart.com/ir0nstuff" data-i18n="link.deviantart">&gt; DEVIANTART PROFILE &lt;</a></td></tr>
 </table>
 </center>
 
@@ -133,8 +130,8 @@
 <!-- ROM DECOMPS -->
 <a name="decomps"></a>
 <center>
-<div class="section-title">== ROM DECOMPS ==</div>
-<div class="section-sub">AI assisted decompilation of old games.</div>
+<div class="section-title" data-i18n="decomps.title">== ROM DECOMPS ==</div>
+<div class="section-sub" data-i18n="decomps.sub">AI assisted decompilation of old games.</div>
 <br>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
   <tr><td align="center"><a href="https://github.com/nefelibatacfg/Quest-RPG---Brian-s-Journey-USA-Decompilation.">&gt; QUEST RPG DECOMP &lt;</a></td></tr>
@@ -149,12 +146,13 @@
 <!-- MISCELLANEOUS PROJECTS -->
 <a name="misc"></a>
 <center>
-<div class="section-title">== MISCELLANEOUS PROJECTS ==</div>
-<div class="section-sub">everything else that doesn't fit in the other boxes.</div>
+<div class="section-title" data-i18n="misc.title">== MISCELLANEOUS PROJECTS ==</div>
+<div class="section-sub" data-i18n="misc.sub">everything else that doesn't fit in the other boxes.</div>
 <br>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
   <tr><td align="center"><a href="https://github.com/nefelibatacfg/DOS-Video-Synth">&gt; DOS VIDEO SYNTH &lt;</a></td></tr>
   <tr><td align="center"><a href="https://github.com/nefelibatacfg/NES-VIDEO-SYNTH">&gt; NES VIDEO SYNTH &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://github.com/nefelibatacfg/Melodice-Midi-generator">&gt; MELODICE - MELODY GENERATOR &lt;</a></td></tr>
 </table>
 </center>
 
@@ -165,20 +163,18 @@
 <!-- HOBBIES -->
 <a name="hobbies"></a>
 <center>
-<div class="section-title">== HOBBIES AND INTERESTS ==</div>
+<div class="section-title" data-i18n="hobbies.title">== HOBBIES AND INTERESTS ==</div>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="70%">
   <tr><td align="left">
-    <font size="3">I'm a media nerd, meaning I spend way too much time not only watching movies, TV series, and anime, and reading comics and manga, but also hunting down obscure stuff.<br><br>
-    I love sci-fi TV series from the early 1990s, and I'm always on the lookout for something new to me—which is why I have IMDb lists. Check them out if you're interested.<br><br>
-    Some of my personal favorites are Farscape, Stargate SG-1, Babylon 5, Star Trek: Deep Space Nine, and The X-Files. I'm also a huge fan of the cinema of David Lynch, the manga of Junji Ito, the practical effects of Tom Savini, and, of course, the chin of Bruce Campbell.</font>
+    <font size="3"><span data-i18n="hobbies.p1">I'm a media nerd, meaning I spend way too much time not only watching movies, TV series, and anime, and reading comics and manga, but also hunting down obscure stuff.</span><br><br><span data-i18n="hobbies.p2">I love sci-fi TV series from the early 1990s, and I'm always on the lookout for something new to me—which is why I have IMDb lists. Check them out if you're interested.</span><br><br><span data-i18n="hobbies.p3">Some of my personal favorites are Farscape, Stargate SG-1, Babylon 5, Star Trek: Deep Space Nine, and The X-Files. I'm also a huge fan of the cinema of David Lynch, the manga of Junji Ito, the practical effects of Tom Savini, and, of course, the chin of Bruce Campbell.</span></font>
   </td></tr>
 </table>
 <br>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
-  <tr><td align="center"><a href="https://www.imdb.com/user/ur91559805">&gt; IMDb PROFILE - Check out my lists &lt;</a></td></tr>
-  <tr><td align="center"><a href="https://myanimelist.net/profile/Ir0nboy">&gt; MAL PROFILE &lt;</a></td></tr>
-  <tr><td align="center"><a href="https://letterboxd.com/Iron92/">&gt; LETTERBOXD PROFILE - Check my lists and personal collection &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://www.imdb.com/user/ur91559805" data-i18n="link.imdb">&gt; IMDb PROFILE - Check out my lists &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://myanimelist.net/profile/Ir0nboy" data-i18n="link.mal">&gt; MAL PROFILE &lt;</a></td></tr>
+  <tr><td align="center"><a href="https://letterboxd.com/Iron92/" data-i18n="link.letterboxd">&gt; LETTERBOXD PROFILE - Check my lists and personal collection &lt;</a></td></tr>
 </table>
 </center>
 
@@ -190,11 +186,80 @@
 <center>
 <table border="1" cellpadding="4" cellspacing="0" width="70%">
   <tr>
-    <td align="center" width="50%"><a href="mailto:ir0npichula@gmail.com">email me</a></td>
-    <td align="center" width="50%"><a href="https://github.com/nefelibatacfg">my github</a></td>
+    <td align="center" width="50%"><a href="mailto:ir0npichula@gmail.com" data-i18n="footer.email">email me</a></td>
+    <td align="center" width="50%"><a href="https://github.com/nefelibatacfg" data-i18n="footer.github">my github</a></td>
   </tr>
 </table>
 </center>
+
+<script>
+  /* Simple EN/ES language switcher. EN text stays as the static default; ES strings below. */
+  var ES = {
+    'nav.music': '[ MÚSICA ]',
+    'nav.art': '[ ARTE DIGITAL ]',
+    'nav.decomps': '[ DECOMPS DE ROMS ]',
+    'nav.misc': '[ PROYECTOS VARIOS ]',
+    'nav.hobbies': '[ PASATIEMPOS ]',
+    'who.title': '== ¿QUIÉN ES IRON? ==',
+    'who.p1': 'Soy un productor de música electrónica, friki de los medios, gamer y aficionado al arte digital de Uruguay. Me encanta trastear con diseño 2D y 3D, edición de video y herramientas creativas, tanto antiguas como nuevas. Siempre estoy buscando herramientas gratuitas y poco conocidas para usar en mis videos y música.',
+    'who.p2': 'También tengo formación en producción audiovisual, que estudié formalmente. He escrito guiones para producciones independientes y trabajé como asistente de dirección en un video musical para una banda local de heavy metal.',
+    'who.linktree': '> link tree con todos mis enlaces personales <',
+    'music.title': '== MÚSICA ==',
+    'music.p1': 'Empecé a producir música alrededor de 2020. El synthwave fue mi género principal durante un tiempo, en parte por lo accesibles que son los sintetizadores y los presets. Hoy en día, me gusta pensar que he desarrollado mi propio estilo, o al menos algo que se siente como mío.',
+    'music.p2': 'Me gusta mucho experimentar, así que he producido temas que van desde synthwave, synthpop y darkwave hasta dubstep, DnB, lo-fi y más allá.',
+    'link.youtube': '> CANAL DE YOUTUBE <',
+    'art.title': '== ARTE DIGITAL ==',
+    'art.p1': 'No soy profesional en absoluto; solo disfruto jugando con herramientas de diseño 2D y 3D. Conozco un poco de Blender y me manejo bien con Photoshop, que uso desde hace más de 15 años. La mayoría de las cosas que diseño son para mis videos musicales y para mantener un tema personal en todas las plataformas que uso.',
+    'link.deviantart': '> PERFIL DEVIANTART <',
+    'decomps.title': '== DECOMPS DE ROMS ==',
+    'decomps.sub': 'Decompilación de juegos antiguos asistida por IA.',
+    'misc.title': '== PROYECTOS VARIOS ==',
+    'misc.sub': 'todo lo demás que no cabe en las otras cajas.',
+    'hobbies.title': '== PASATIEMPOS E INTERESES ==',
+    'hobbies.p1': 'Soy un friki de los medios, lo que significa que paso muchísimo tiempo no solo viendo películas, series y anime, y leyendo cómics y manga, sino también buscando cosas oscuras y poco conocidas.',
+    'hobbies.p2': 'Me encantan las series de ciencia ficción de principios de los 90 y siempre estoy buscando algo nuevo para mí, por eso tengo listas en IMDb. Échales un vistazo si te interesan.',
+    'hobbies.p3': 'Algunos de mis favoritos personales son Farscape, Stargate SG-1, Babylon 5, Star Trek: Deep Space Nine y The X-Files. También soy un gran fan del cine de David Lynch, del manga de Junji Ito, de los efectos prácticos de Tom Savini y, por supuesto, de la barbilla de Bruce Campbell.',
+    'link.imdb': '> PERFIL IMDb - Mira mis listas <',
+    'link.mal': '> PERFIL MAL <',
+    'link.letterboxd': '> PERFIL LETTERBOXD - Mira mis listas y mi colección personal <',
+    'footer.email': 'escríbeme',
+    'footer.github': 'mi github'
+  };
+
+  var enText = {};
+  function loadLang() { try { return localStorage.getItem('iron-lang'); } catch (e) { return null; } }
+  function saveLang(v) { try { localStorage.setItem('iron-lang', v); } catch (e) {} }
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var k = els[i].getAttribute('data-i18n');
+      if (lang === 'es' && ES[k] !== undefined) {
+        els[i].textContent = ES[k];
+      } else if (enText[k] !== undefined) {
+        els[i].textContent = enText[k];
+      }
+    }
+    var t = document.getElementById('lang-toggle');
+    if (t) { t.textContent = (lang === 'es') ? '[ ENGLISH ]' : '[ ESPAÑOL ]'; }
+    saveLang(lang);
+  }
+
+  function toggleLang() {
+    setLang(document.documentElement.lang === 'es' ? 'en' : 'es');
+    return false;
+  }
+
+  (function init() {
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var k = els[i].getAttribute('data-i18n');
+      if (!(k in enText)) { enText[k] = els[i].textContent; }
+    }
+    setLang(loadLang() === 'es' ? 'es' : 'en');
+  })();
+</script>
 
 </body>
 </html>
